@@ -53,7 +53,7 @@ Where possible, appropriate external entities are consulted and decisions are in
 
 # What is expected of members to be part of this group?
 
-1. Some reasonable track record of contribution to the groups work
+1. Some reasonable track record of contribution to the group's work
 2. A reasonable understanding of the norms around use cases, users, stability expectations and so on.
 3. Preparedness to deal with platforms which may not be the team member's default or preferred.
    For example, a Linux-based developer needs to be prepared to at least work with the Windows-specific aspects of `rustup`.
