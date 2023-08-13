@@ -5,7 +5,7 @@ There is a stream of small updates needed as the ecosystem changes (e.g. the rec
 There are some tradeoffs that need reviewing and re-evaluation such as not falling back to copy during installs.
 And there are some thorny problems that provide a continual tax on everyone such as the lack of concurrency safety.
 
-## Priorities
+# Priorities
 
 Right now we manage to deliver 0 consistently, 1 usually, and 2 is spotty, the rest happen from time to time very inconsistently.
 
@@ -36,7 +36,7 @@ Right now we manage to deliver 0 consistently, 1 usually, and 2 is spotty, the r
  * Revamping the download/install mechanism to be radically faster and more bandwidth friendly (e.g. use a content addressed store locally rather than downloading archives)
  * introduce a programmatic interface to rustup (e.g. a rustupd or a `rustup serve` that speaks some protocol over stdin/stdout)
 
-## Project needs
+# Project needs
 
 Rustup needs contributions in all of the priorities above.
 
